@@ -174,6 +174,7 @@
         <div class="header">
             <div class="profile-img">👤</div>
             <h1>Ivan Thomas</h1>
+            <h1> sumit ladla</h1>
             <p class="tagline">Information Technology Student | Supply Chain & Tech Integration Specialist blah blah</p>
         </div>
 
