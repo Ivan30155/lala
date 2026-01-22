@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Introduction</title>
+    <title>Ivan Thomas - Introduction</title>
     <style>
         * {
             margin: 0;
@@ -174,7 +174,7 @@
         <div class="header">
             <div class="profile-img">👤</div>
             <h1>Ivan Thomas</h1>
-            <p class="tagline">Information Technology Student | Supply Chain & Tech Integration Specialist</p>
+            <p class="tagline">Information Technology Student | Supply Chain & Tech Integration Specialist blah blah</p>
         </div>
 
         <div class="content">
@@ -256,6 +256,16 @@
                     <div class="year">2021</div>
                     <p>Successfully completed secondary education with strong academic performance across all subjects, 
                     establishing a solid foundation for higher studies.</p>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>Key Coursework</h2>
+                <div class="education-item">
+                    <h3>DevOps</h3>
+                    <div class="institution">Taught by Prof. SPJ</div>
+                    <p>Comprehensive study of DevOps practices, tools, and methodologies including CI/CD pipelines, 
+                    containerization, automation, and cloud infrastructure management.</p>
                 </div>
             </div>
 
